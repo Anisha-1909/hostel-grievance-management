@@ -1,0 +1,164 @@
+.container {
+  max-width: 1000px;
+  margin: 25px auto;
+  background-color: white;
+  border: 2px solid #e0e5ec;
+  border-radius: 30px;
+  overflow: hidden;
+}
+
+.header {
+  background-color: #e9f2ff;
+  padding: 30px;
+}
+
+.header h1 {
+  color: #2459a6;
+  font-size: 28px;
+  margin-bottom: 20px;
+}
+
+.header p {
+  color: #536984;
+  font-size: 20px;
+  margin-bottom: 25px;
+  line-height: 1.5;
+}
+
+.header nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+}
+
+.header nav a,
+.header nav button {
+  text-decoration: none;
+  background-color: #cfe5ff;
+  color: #07569d;
+  padding: 12px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 16px;
+  border: none;
+  cursor: pointer;
+}
+
+.header nav a:hover,
+.header nav button:hover {
+  background-color: #b5d8ff;
+}
+
+/* Grievance Form */
+
+.form-section {
+  padding: 30px;
+}
+
+.form-section h2 {
+  font-size: 30px;
+  color: #111;
+  margin-bottom: 20px;
+}
+
+.description {
+  font-size: 18px;
+  color: #687b96;
+  margin-bottom: 30px;
+}
+
+.form-section form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-section label {
+  font-size: 19px;
+  font-weight: bold;
+  margin-bottom: 10px;
+}
+
+.form-section input,
+.form-section select,
+.form-section textarea {
+  width: 100%;
+  padding: 17px;
+  border: 2px solid #d0dae7;
+  border-radius: 15px;
+  font-size: 17px;
+  margin-bottom: 25px;
+  outline: none;
+}
+
+.form-section input:focus,
+.form-section select:focus,
+.form-section textarea:focus {
+  border-color: #2865ed;
+}
+
+.form-section textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.form-section button {
+  background-color: #234b83;
+  color: white;
+  border: none;
+  padding: 20px;
+  border-radius: 15px;
+  font-size: 21px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+/* Track Complaint Section */
+
+.track-section {
+  padding: 10px 25px 50px 25px;
+  border-top: 2px solid #d9eaff;
+}
+
+.track-section h2 {
+  font-size: 30px;
+  color: #111;
+  margin-bottom: 20px;
+  margin-top: 20px;
+}
+.track-section p {
+  font-size: 17px;
+  color: #111;
+  margin-top: 10px;
+}
+
+.track-section form {
+  display: flex;
+  gap: 12px;
+}
+
+.track-section input {
+  padding: 10px;
+  width: 200px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 16px;
+}
+
+.track-section button {
+  padding: 12px 20px;
+  background-color: #234b83;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.track-section input:focus {
+  outline: none;
+
+  border-color: #2865ed;
+}
+.complaint-details {
+  margin-top: 20px;
+}
