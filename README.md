@@ -27,7 +27,6 @@ Students can submit grievances and track their progress, while adminis can view 
 
 ###  [Admin Panel](frontend/public/admin.png) 
 
-## Future Improvements
-- Implement secure admin authentication.
-- Deploy the application using cloud hosting.
+ 
+
 
