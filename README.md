@@ -1,6 +1,5 @@
 # Hostel Grievance Management
-The Hostel Grievance Management System provides a platform for handling common hostel problems.
-Students can submit grievances and track their progress, while adminis can view complaints and update their status.
+The Hostel Grievance Management System provides a platform for handling common hostel-related problems.Students report issues by submitting grievances and track their progress,while admin can view complaints and update their resolution status.
 
 ## Features
 ### Student Portal
