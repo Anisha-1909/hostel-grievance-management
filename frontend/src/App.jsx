@@ -47,5 +47,4 @@ function AdminPage() {
 }
 
 export default App;
-
-// Form submission → Generate complaint ID → Store data in App.jsx → Pass data to TrackComplaint → Display result.
+ 
